@@ -1,0 +1,16 @@
+# Quick Reference: Commands to Run
+
+# 1. Check access (do this first!)
+./check-access.sh
+
+# 2. Start the bridge
+./start.sh
+
+# OR with debug logging:
+LOG_LEVEL=debug bun run src/index.ts
+
+# 3. Check health (in another terminal)
+curl http://localhost:3000/health
+
+# 4. Stop the bridge
+# Press Ctrl+C in the terminal where it's running
